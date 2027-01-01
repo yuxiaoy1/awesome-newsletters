@@ -13,6 +13,7 @@ Inspired by [Indie Hackers - What are the best newsletters you're subscribed to?
 - [A Cup of Copy](https://www.kaleighmoore.com/newsletter) - Thoughts on all things copywriting and freelancing shared every other Wednesday by Kaleigh Moore.
 - [The Startup](https://thestartup.substack.com/) - Summarising: 📚 + 💭 + 🧠 about entrepreneurship, startups and life.
 - [Justin's Newsletter](https://justinjackson.ca/newsletter) - Every Saturday morning I send an email to my list. I talk about bootstrapping, making stuff with computers, and earning a living on the internet.
+- [AffiliList Monday Affiliate Digest](https://www.affililist.com) - Weekly curated digest of newly verified SaaS and AI affiliate programs with commission rates and cookie windows.
 - [Lenny's Newsletter](https://duuce.com/content/newsletter-lenny) - A weekly advice column about product, growth, working with humans, and anything else that's stressing you out at the office.
 - [Zero to Marketing](https://zerotomarketing.com/) - Learn marketing from case studies, Every Monday I pick a new online business and write a 5-minute read case study with actionable tips on how I'd grow it.
 - [Digital Assets](https://digitalasset.substack.com/) - Newsletter about teaching you how to create wealth through online businesses.
